@@ -3,12 +3,12 @@ Even though we can not force you to follow them, we still recommend you to keep 
 
 1. Methodenaufbau: <br>
 Erste Zeile: Methodennamen mit Parameter<br>
--> Dabei immer Präfix [a|an] für Parameter wie zB. aString, anObject<br>
+-> Dabei immer Präfix _[a | an]_ für Parameter wie zB. `aString`, `anObject`<br>
 2 - n.Zeile : Kommentar<br>
 n+1. Zeile: Zeile leerlassen<br>
 n+2. Zeile Methodencode<br>
 
-2. Wenn es basicAccessor und accessor gibt, muss accessor kommentiert werden.
+2. Wenn es `basicAccessor` und `accessor` gibt, muss `accessor` kommentiert werden.
 
 3. Letzte Zeile einer Funktion mit keinem Punkt.
 
@@ -19,43 +19,44 @@ n+2. Zeile Methodencode<br>
 5. Konstruktor auf Klassenseite setzt nur die Parameter, welche übergeben werden.
 
 
-6. Initialize der Variablen stets in der initialize-Methode der Klasse (möglichst lazy init vermeiden).
+6. Initialize der Variablen stets in der `initialize`-Methode der Klasse (möglichst lazy init vermeiden).
 
 
 7. Hardgecodede Daten als Konstanten auf Klassenseite / Klassenmethoden
 
 
-8. Konstruktoren nicht mit with:with:with:...sondern havingString: readingFromFile: etc
+8. Konstruktoren nicht mit `with:with:with:...` sondern `havingString: readingFromFile:` etc
 
 
 9. Bei Cascades folgender Aufbau (Methoden in extra Zeilen und eins eingerückt):<br>
-	objekt<br>
-		&ensp;&ensp;&ensp;methode1;<br>
-		&ensp;&ensp;&ensp;methode2<br>
+	`objekt`<br>
+		&ensp;&ensp;&ensp;`methode1;`<br>
+		&ensp;&ensp;&ensp;`methode2`<br>
 
 
 10. Bei Blöcken keine Leerzeichen zwischen Blockinhalt und Blockklammern.
 
 
-11. In Schleifen haben Variablen auch die Vorsilbe “a” oder “an” (wie in Parametern) <br>
-	Bsp: self submorphs do: [:aMorph | …]
-	und nicht self submorphs do: [:morph | ...]
+11. In Schleifen haben Variablen auch die Vorsilbe _[a | an]_ (wie in Parametern) <br>
+	Bsp: `self submorphs do: [:aMorph | ...]` <br>
+	und nicht `self submorphs do: [:morph | ...]` <br>
+Ausnahme bilden Variablen, die keine Collection von Objekten sind, hier wird _the_ verwendet <br>
+	Bsp: `self doSomethingSelector ifNotNil: [:theSymbol | ...]` <br>
 
 
 12. Klammern bei Code über mehrere Zeilen wie folgt: (Smalltalk-style brackets) <br>
-	self submorphs do: [:aMorph |<br>
-	&ensp;&ensp;&ensp;code]
+	`self submorphs do: [:aMorph |`<br>
+	&ensp;&ensp;&ensp;&ensp;`code]`
 
 
-13. has<>, is<>-Methoden, die nicht direkt den Wert einer Instanzvariable wiedergeben in Category “testing”.
+13. `has<>`, `is<>`-Methoden, die nicht direkt den Wert einer Instanzvariable wiedergeben in Category “testing”.
 
 
 14. Leerzeile zwischen super und eigentlichem Code:<br>
-	super initialize.<br>
-<br>
-	&ensp;&ensp;&ensp;&ensp;code <...><br>
+	`super initialize.`<br><br>
+	`code ...` <br>
 
 15. Leerzeile vorm Return
 
 
-16. Leerzeichen bei Punkten: 10 @ 10
+16. Leerzeichen bei Punkten: `10 @ 10`
