@@ -60,3 +60,5 @@ Ausnahme bilden Variablen, die keine Collection von Objekten sind, hier wird _th
 
 
 16. Leerzeichen bei Punkten: `10 @ 10`
+
+17. Konstruktoren stets mit Präfix `new`
