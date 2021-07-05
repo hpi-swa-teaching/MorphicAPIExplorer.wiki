@@ -6,8 +6,8 @@ Erste Zeile: Methodennamen mit Parameter<br>
 -> Dabei immer Präfix _[a | an]_ für Parameter wie zB. `aString`, `anObject`<br>
 2 - n.Zeile : Kommentar<br>
 n+1. Zeile: Zeile leerlassen<br>
-n+2. Zeile lokale Variablen<br>
-n+3. Zeile Methodencode <br>
+n+2. Zeile: lokale Variablen<br>
+n+3. Zeile: Methodencode <br>
 
 2. Wenn es `basicAccessor` und `accessor` gibt, muss `accessor` kommentiert werden.
 
