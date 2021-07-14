@@ -37,6 +37,13 @@ n+3. Zeile: Methodencode <br>
 
 10. Bei Blöcken keine Leerzeichen zwischen Blockinhalt und Blockklammern.
 
+11. Format bei Ein-Statement-Blöcken, sofern Codezeile nicht zu lang: <br>
+	`someCode: [statement]`<br>
+    Format bei Blöcken mit mehreren Statements:<br>
+	`someCode: [`<br>
+		&ensp;&ensp;`statement1.`<br>
+		&ensp;&ensp;`...statementN]`<br>
+ 
 
 11. In Schleifen haben Variablen auch die Vorsilbe _[a | an]_ (wie in Parametern) <br>
 	Bsp: `self submorphs do: [:aMorph | ...]` <br>
