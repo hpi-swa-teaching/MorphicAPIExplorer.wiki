@@ -28,16 +28,18 @@ n+3. Zeile: Methodencode <br>
 
 8. Konstruktoren nicht mit `with:with:with:...` sondern `havingString: readingFromFile:` etc
 
+9. Konstruktoren stets mit Präfix `new`
 
-9. Bei Cascades folgender Aufbau (Methoden in extra Zeilen und eins eingerückt):<br>
+
+10. Bei Cascades folgender Aufbau (Methoden in extra Zeilen und eins eingerückt):<br>
 	`objekt`<br>
 		&ensp;&ensp;&ensp;`methode1;`<br>
 		&ensp;&ensp;&ensp;`methode2`<br>
 
 
-10. Bei Blöcken keine Leerzeichen zwischen Blockinhalt und Blockklammern.
+11. Bei Blöcken keine Leerzeichen zwischen Blockinhalt und Blockklammern.
 
-11. Format bei Ein-Statement-Blöcken, sofern Codezeile nicht zu lang: <br>
+12. Format bei Ein-Statement-Blöcken, sofern Codezeile nicht zu lang: <br>
 	`someCode: [statement]`<br>
     Format bei Blöcken mit mehreren Statements:<br>
 	`someCode: [`<br>
@@ -45,28 +47,27 @@ n+3. Zeile: Methodencode <br>
 		&ensp;&ensp;`...statementN]`<br>
  
 
-11. In Schleifen haben Variablen auch die Vorsilbe _[a | an]_ (wie in Parametern) <br>
+13. In Schleifen haben Variablen auch die Vorsilbe _[a | an]_ (wie in Parametern) <br>
 	Bsp: `self submorphs do: [:aMorph | ...]` <br>
 	und nicht `self submorphs do: [:morph | ...]` <br>
 Ausnahme bilden Variablen, die keine Collection von Objekten sind, hier wird _the_ verwendet <br>
 	Bsp: `self doSomethingSelector ifNotNil: [:theSymbol | ...]` <br>
 
 
-12. Klammern bei Code über mehrere Zeilen wie folgt: (Smalltalk-style brackets) <br>
+14. Klammern bei Code über mehrere Zeilen wie folgt: (Smalltalk-style brackets) <br>
 	`self submorphs do: [:aMorph |`<br>
 	&ensp;&ensp;&ensp;&ensp;`code]`
 
 
-13. `has<>`, `is<>`-Methoden, die nicht direkt den Wert einer Instanzvariable wiedergeben in Category “testing”.
+15. `has<>`, `is<>`-Methoden, die nicht direkt den Wert einer Instanzvariable wiedergeben in Category “testing”.
 
 
-14. Leerzeile zwischen super und eigentlichem Code:<br>
+16. Leerzeile zwischen super und eigentlichem Code:<br>
 	`super initialize.`<br><br>
 	`code ...` <br>
 
-15. Leerzeile vorm Return
+17. Leerzeile vorm Return
 
 
-16. Leerzeichen bei Punkten: `10 @ 10`
+18. Leerzeichen bei Punkten: `10 @ 10`
 
-17. Konstruktoren stets mit Präfix `new`
