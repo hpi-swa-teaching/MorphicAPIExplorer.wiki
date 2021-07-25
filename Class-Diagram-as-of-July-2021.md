@@ -1,1 +1,1 @@
-![Klassendiagramm](https://drive.google.com/file/d/1RbH5tbdQCPAzZ1JMjAPkhnHzBOWwfMrd/view?usp=sharing)
+![Klassendiagramm](https://raw.githubusercontent.com/hpi-swa-teaching/MorphicAPIExplorer/dev/pictures/Klassendiagramm%20MEX.png)
