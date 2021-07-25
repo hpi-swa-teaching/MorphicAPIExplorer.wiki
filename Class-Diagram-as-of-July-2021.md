@@ -1,0 +1,1 @@
+![Klassendiagramm](https://drive.google.com/file/d/1RbH5tbdQCPAzZ1JMjAPkhnHzBOWwfMrd/view?usp=sharing)
